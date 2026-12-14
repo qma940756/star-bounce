@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>STAR BOUNCE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+
+  <div id="hud" class="hidden">
+    <div class="hud-left">
+      <span id="score">Score: 0</span>
+      <span id="stars">☆☆☆</span>
+    </div>
+    <div class="hud-right">
+      <span id="shots"></span>
+      <button id="restartBtn" type="button">Restart</button>
+      <button id="menuBtn" type="button">Menu</button>
+    </div>
+  </div>
+
+  <div id="home" class="overlay">
+    <div class="panel">
+      <div class="logo-star">★</div>
+      <h1>STAR BOUNCE</h1>
+      <p class="tagline">Launch Pip, topple the towers, rescue the stars!</p>
+      <button id="playBtn" class="big" type="button">▶ Play</button>
+      <button id="howBtn" type="button">How to Play</button>
+      <div id="howText" class="hidden">
+        <p>Drag Pip back on the slingshot and release to launch.</p>
+        <p>Knock down every Mud Mite before you run out of shots.</p>
+        <p>Glass breaks easily. Wood is tougher. Stone is toughest.</p>
+        <p>Grab the golden stars for bonus points!</p>
+      </div>
+      <p class="level-name">Level 1 · Meadow Towers</p>
+    </div>
+  </div>
+
+  <div id="end" class="overlay hidden">
+    <div class="panel">
+      <h1 id="endTitle">You Win!</h1>
+      <div id="endStars"></div>
+      <p id="endText"></p>
+      <button id="againBtn" class="big" type="button">Play Again</button>
+      <button id="homeBtn" type="button">Home</button>
+    </div>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
